@@ -47,18 +47,6 @@
 ----
 
 <div align="center">
-<img src="assets/motion/sections/03-field-reports.gif" width="100%" alt="03 — Field Reports" />
-</div>
-
-<div align="center">
-
-
-  
-<img src="assets/projects/mr-robot-mission-file-index.svg" width="100%" alt="MR. ROBOT — Documentation System / Mission File Index" />
-<img src="assets/projects/field-reports-dark.svg" width="100%" alt="Field Reports — one unified panel containing Enterprise Network Defense, Gmail Automation, WebSec Lab and MR. ROBOT — ROOT ACCESS with operation notes" />
-</div>
-
-<div align="center">
 
 
   
