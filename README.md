@@ -22,6 +22,20 @@
 
 ----
 
+
+<div align="center">
+<img src="assets/motion/sections/03-field-reports.gif" width="100%" alt="03 — Field Reports" />
+</div>
+
+<div align="center">
+
+
+  
+<img src="assets/projects/mr-robot-mission-file-index.svg" width="100%" alt="MR. ROBOT — Documentation System / Mission File Index" />
+<img src="assets/projects/field-reports-dark.svg" width="100%" alt="Field Reports — one unified panel containing Enterprise Network Defense, Gmail Automation, WebSec Lab and MR. ROBOT — ROOT ACCESS with operation notes" />
+</div>
+
+
 <img src="https://skillicons.dev/icons?i=py,js,ts,react,html,css,sqlite,c,cpp,kali,linux,windows,git,github&theme=dark&perline=14" alt="Python, JavaScript, TypeScript, React, HTML, CSS, SQLite, C, C++, Kali Linux, Linux, Windows, Git and GitHub" />
 
 <a href="https://nmap.org/" title="Nmap"><img src="assets/icons/nmap.svg" width="48" height="48" alt="Nmap icon" /></a>
